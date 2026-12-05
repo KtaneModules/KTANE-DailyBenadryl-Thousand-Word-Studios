@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 347 347">
+  <defs>
+    <style>
+      .cls-1{fill:none;stroke:#000000;stroke-width:2}
+      .cls-2{fill:#ffffff;stroke:#000000;stroke-width:2;stroke-miterlimit:10}
+      .cls-3{font-family:&apos;Source Sans 3&apos;, sans-serif;font-size:12px;fill:#000000}
+      .cls-4{fill:none;stroke:#000000;stroke-width:2;stroke-miterlimit:10}
+    </style>
+  </defs>
+  <title>Module Name.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="5" y="5" width="337" height="337" class="cls-1"/>
+    <circle cx="298" cy="40" r="16" class="cls-1"/>
+    <rect x="13.667" y="14.333" width="252.666" height="239" class="cls-2"/>
+    <text transform="matrix(5.504 0 0 5.504 124.262 317.802)" x="0" y="0" xml:space="preserve" class="cls-3"><tspan x="0" y="0">344</tspan></text>
+    <polygon points="114.262,274.333 99.333,295.544 114.262,316.667 106.667,295.544" class="cls-4"/>
+    <polygon points="97.631,274.333 72.333,295.544 97.631,316.667 84.76,295.544" class="cls-4"/>
+    <polygon points="76,274.333 40.351,295.544 76,316.667 57.863,295.544" class="cls-4"/>
+    <polygon points="234.089,316.711 249.018,295.5 234.089,274.377 241.685,295.5" class="cls-4"/>
+    <polygon points="250.72,316.711 276.018,295.5 250.72,274.377 263.591,295.5" class="cls-4"/>
+    <polygon points="272.351,316.711 308,295.5 272.351,274.377 290.488,295.5" class="cls-4"/>
+    <circle cx="304.583" cy="149.75" r="30.417" class="cls-4"/>
+    <line x1="51.351" y1="87.47" x2="91.479" y2="47.342" class="cls-4"/>
+    <line x1="50.351" y1="127" x2="228.461" y2="127" class="cls-4"/>
+    <path d="M103.388 73.675 L175.425 73.675 C185.734 73.675 194.092 82.033 194.092 92.342 L194.092 92.342 C194.092 102.651 185.734 111.009 175.425 111.009 L103.388 111.009 C93.078 111.009 84.721 102.651 84.721 92.342 L84.721 92.342 C84.721 82.033 93.078 73.675 103.388 73.675 Z" class="cls-4"/>
+    <path d="M81.833 162.667 L198.167 162.667 C204.61 162.667 209.833 167.89 209.833 174.333 L209.833 174.333 C209.833 180.777 204.61 186 198.167 186 L81.833 186 C75.39 186 70.167 180.777 70.167 174.333 L70.167 174.333 C70.167 167.89 75.39 162.667 81.833 162.667 Z" class="cls-4"/>
+    <rect x="51.539" y="47.342" width="176.922" height="167.353" class="cls-4"/>
+  </g>
+</svg>
